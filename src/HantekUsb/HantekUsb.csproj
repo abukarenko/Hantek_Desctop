@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>assets/hantek.ico</ApplicationIcon>
+    <Version>0.2.1</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="protocol.inf" />
+    <EmbeddedResource Include="assets/hantek.ico" />
+  </ItemGroup>
+</Project>

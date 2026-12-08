@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0-windows</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/HantekUsb/Protocol.cs" Link="Protocol.cs" />
+    <Compile Include="../../src/HantekUsb/Settings.cs" Link="Settings.cs" />
+    <Compile Include="../../src/HantekUsb/Usb.cs" Link="Usb.cs" />
+    <EmbeddedResource Include="../../src/HantekUsb/protocol.inf" LogicalName="HantekUsb.protocol.inf" />
+  </ItemGroup>
+</Project>
